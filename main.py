@@ -1,0 +1,11 @@
+import tkinter as tk
+window = tk.Tk()
+window.title("Basic Window")
+window.geometry("400x200")
+label1 = tk.Label(window, text = "name")
+label1.pack()
+entry1 = tk.Entry(window)
+entry1.pack()
+button1 = tk.Button(window, text = "CLick me")
+button1.pack()
+window.mainloop()
